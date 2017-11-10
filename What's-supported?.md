@@ -15,6 +15,7 @@ CSS properties:
 - [x] background-image (single)
 - [x] border-radius (partial support - only `%` value is supported)
 - [x] background-color
+- [ ] background-gradient
 - [x] border-color
 - [x] border-width
 - [x] font-family (font has to be installed on your computer and have the exact same name)
@@ -31,3 +32,4 @@ CSS properties:
 - [x] box-shadow (single)
 - [x] visibility
 - [x] opacity
+- [ ] text-shadow
