@@ -1,0 +1,33 @@
+- [x] element sizes and positions
+- [ ] the way elements should behave when resized (responsivity)
+
+Images:
+
+- [x] jpg
+- [x] png
+- [x] static gif
+- [ ] animated gif
+- [ ] svg
+- [ ] webp
+
+CSS properties:
+
+- [x] background-image (single)
+- [x] border-radius (partial support - only `%` value is supported)
+- [x] background-color
+- [x] border-color
+- [x] border-width
+- [x] font-family (font has to be installed on your computer and have the exact same name)
+- [x] font-weight
+- [x] font-size
+- [x] line-height
+- [x] letter-spacing
+- [x] color
+- [x] text-transform
+- [x] text-decoration-style
+- [x] text-align
+- [x] justify-content
+- [x] display
+- [x] box-shadow (single)
+- [x] visibility
+- [x] opacity
