@@ -15,6 +15,9 @@ CSS properties:
 - [x] background-image
   - [ ] multiple backgrounds
 - [ ] background-position (expect image sprites not to work)
+- [x] border
+  - [ ] multiple borders
+  - [ ] support for setting individual borders (e.g. border-left)
 - [x] border-radius (partial support - only `%` value is supported)
 - [x] background-color
 - [ ] background-gradient
@@ -33,9 +36,12 @@ CSS properties:
 - [x] text-align
 - [x] justify-content
 - [x] display
-- [x] box-shadow (single)
+- [x] box-shadow
+  - [ ] inner shadow
+  - [ ] multiple shadows
 - [x] visibility
 - [x] opacity
 - [ ] text-shadow
 - [ ] overflow
 - [ ] text-indent
+- [ ] transform
