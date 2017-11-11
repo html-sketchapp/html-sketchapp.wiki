@@ -37,3 +37,5 @@ CSS properties:
 - [x] visibility
 - [x] opacity
 - [ ] text-shadow
+- [ ] overflow
+- [ ] text-indent
