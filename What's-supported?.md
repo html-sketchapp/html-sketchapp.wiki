@@ -18,10 +18,10 @@ CSS properties:
 - [ ] background-position (expect image sprites not to work)
 - [x] border
   - [ ] multiple borders
-  - [ ] support for setting individual borders (e.g. border-left)
+  - [x] support for setting individual borders (e.g. border-left)
 - [x] border-radius (partial support - only `%` value is supported)
 - [x] background-color
-- [ ] background-gradient
+- [x] background-gradient
   - [x] linear gradient (only some angles)
   - [ ] radial gradient
 - [x] border-color
@@ -38,7 +38,7 @@ CSS properties:
 - [x] justify-content
 - [x] display
 - [x] box-shadow
-  - [ ] inner shadow
+  - [x] inner shadow
   - [ ] multiple shadows
 - [x] visibility
 - [x] opacity
