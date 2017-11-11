@@ -14,6 +14,7 @@ CSS properties:
 
 - [x] background-image
   - [ ] multiple backgrounds
+- [ ] background-position (expect image sprites not to work)
 - [x] border-radius (partial support - only `%` value is supported)
 - [x] background-color
 - [ ] background-gradient
