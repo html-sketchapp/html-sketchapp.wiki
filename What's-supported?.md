@@ -44,5 +44,6 @@ CSS properties:
 - [x] opacity
 - [ ] text-shadow
 - [ ] overflow
+- [ ] clip
 - [ ] text-indent
 - [ ] transform
