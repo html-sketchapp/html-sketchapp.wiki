@@ -1,5 +1,5 @@
 - [x] element sizes and positions
-  - [ ] pseudoelements (before, after, input placeholder)
+  - [ ] pseudoelements (before, after, input placeholder, list decoration)
 - [ ] the way elements should behave when resized (responsivity)
 
 Images:
