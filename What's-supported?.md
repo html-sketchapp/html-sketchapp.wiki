@@ -33,7 +33,12 @@ CSS properties:
 - [x] letter-spacing
 - [x] color
 - [x] text-transform
-- [x] text-decoration-style
+- [x] text-decoration-line
+  - [x] line-through
+  - [x] underline
+  - [ ] overline
+- [ ] text-decoration-color
+- [ ] text-decoration-style
 - [x] text-align
 - [x] justify-content
 - [x] display
