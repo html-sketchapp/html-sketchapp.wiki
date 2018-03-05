@@ -4,7 +4,7 @@ html-sketchapp consists of two parts:
 
 In order to pass information from the phase one to phase two we need an intermediate representation that can be stored as file.
 
-```
+```javascript
 {
   colors: ['#rgb', …],
   textStyles: [TEXT, …],
@@ -23,3 +23,4 @@ In order to pass information from the phase one to phase two we need an intermed
 ```
 
 `VIEW/TEXT/IMAGE` are react primitives serialized using [html-react-primitives](https://github.com/brainly/html-react-primitives) JSON format.
+
