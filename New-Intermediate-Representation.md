@@ -16,7 +16,6 @@ In order to pass information from the phase one to phase two we need an intermed
      name: '',
      items: [{
         name: '',
-        symbol: true,
         component: VIEW/TEXT/IMAGE
      }, …]
   }, …]
