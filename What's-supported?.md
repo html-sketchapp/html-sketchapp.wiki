@@ -8,7 +8,9 @@ Images:
 - [x] png
 - [x] static gif
 - [ ] animated gif
-- [ ] svg
+- [x] svg
+  - [x] inline (`<svg>…</svg>`)
+  - [ ] external (`<img src='….svg' />`)
 - [ ] webp
 
 CSS properties:
