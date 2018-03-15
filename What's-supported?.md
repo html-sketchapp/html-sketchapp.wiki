@@ -1,5 +1,8 @@
 - [x] element sizes and positions
   - [ ] pseudoelements (before, after, input placeholder, list decoration)
+  - [ ] iframe
+  - [ ] video
+  - [ ] picture
 - [ ] the way elements should behave when resized (responsivity)
 
 Images:
@@ -12,7 +15,6 @@ Images:
   - [x] inline (`<svg>…</svg>`)
   - [x] external (`<img src='….svg' />`)
 - [ ] webp
-- [ ] `<picture>` element
 
 CSS properties:
 
