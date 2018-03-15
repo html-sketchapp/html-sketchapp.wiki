@@ -54,4 +54,4 @@ CSS properties:
 - [ ] clip
 - [ ] text-indent
 - [ ] transform
-- [ ] white-space
+- [x] white-space
