@@ -10,8 +10,9 @@ Images:
 - [ ] animated gif
 - [x] svg
   - [x] inline (`<svg>…</svg>`)
-  - [ ] external (`<img src='….svg' />`)
+  - [x] external (`<img src='….svg' />`)
 - [ ] webp
+- [ ] `<picture>` element
 
 CSS properties:
 
