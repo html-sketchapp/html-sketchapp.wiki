@@ -1,8 +1,8 @@
 - [x] element sizes and positions
   - [ ] pseudoelements (before, after, input placeholder, list decoration)
-  - [ ] iframe
-  - [ ] video
-  - [ ] picture
+  - [ ] `<iframe>`
+  - [ ] `<video>`
+  - [ ] `<picture>`
 - [ ] the way elements should behave when resized (responsivity)
 
 Images:
