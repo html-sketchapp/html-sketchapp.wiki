@@ -11,3 +11,5 @@
 ![](https://i.imgur.com/lVeSASX.png)
 
 7. Go back to 4
+
+*Note that line numbers in error messages refer to the transpiled version of the `asketch2sketch.js` file, that can be found in the `/build` folder*
