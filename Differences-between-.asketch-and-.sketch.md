@@ -53,6 +53,8 @@ Uses a binary blob.
 }
 ```
 
+⚠️ No longer true! See https://github.com/brainly/html-sketchapp/issues/99
+
 ## Images
 
 Getting images while running inside of a browser is not always possible (CORS), but also base64'ing big images would make those `.asketch` files huge and unreadable.
