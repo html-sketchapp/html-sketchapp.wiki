@@ -3,6 +3,7 @@
   - [ ] `<iframe>`
   - [ ] `<video>`
   - [ ] `<picture>`
+- [x] Shadow DOM
 - [ ] the way elements should behave when resized (responsivity)
 
 Images:
@@ -20,7 +21,9 @@ CSS properties:
 
 - [x] background-image
   - [ ] multiple backgrounds
-- [ ] background-position (expect image sprites not to work)
+- [x] background-position
+- [ ] background-size
+- [ ] background-repeat
 - [x] border
   - [ ] multiple borders
   - [x] support for setting individual borders (e.g. border-left)
