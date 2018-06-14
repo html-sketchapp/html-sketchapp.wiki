@@ -3,7 +3,7 @@
   - [ ] `<iframe>`
   - [ ] `<video>`
   - [ ] `<picture>`
-- [x] Shadow DOM
+- [x] shadow DOM
 - [ ] the way elements should behave when resized (responsivity)
 
 Images:
