@@ -52,7 +52,7 @@ CSS properties:
 - [x] display
 - [x] box-shadow
   - [x] inner shadow
-  - [ ] multiple shadows
+  - [x] multiple shadows
 - [x] visibility
 - [x] opacity
 - [ ] text-shadow
