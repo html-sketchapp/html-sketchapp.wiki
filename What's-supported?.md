@@ -22,7 +22,7 @@ CSS properties:
 - [x] background-image
   - [ ] multiple backgrounds
 - [x] background-position
-- [ ] background-size
+- [x] background-size
 - [ ] background-repeat
 - [x] border
   - [ ] multiple borders
