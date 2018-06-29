@@ -32,6 +32,7 @@ CSS properties:
 - [x] background-gradient
   - [x] linear gradient (only some angles)
   - [ ] radial gradient
+  - [ ] conic gradient
 - [x] border-color
 - [x] border-width
 - [x] font-family (font has to be installed on your computer and have the exact same name)
