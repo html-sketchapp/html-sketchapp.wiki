@@ -1,4 +1,10 @@
-# DOM Node to Sketch layers
+Here you can learn how to:
+- [Convert single DOM Node to Sketch layers](#convert-single-dom-node-to-sketch-layers)
+- [Convert DOM tree to a Sketch page](#convert-dom-tree-to-a-sketch-page)
+- [Convert DOM Node to a Sketch symbol](#convert-dom-node-to-a-sketch-symbol)
+- [Create Sketch text styles and document colors](#create-sketch-text-styles-and-document-colors)
+
+# Convert single DOM Node to Sketch layers
 
 Grab a single DOM node and convert it into a bunch of Sketch layers.
 
@@ -24,7 +30,7 @@ layers.forEach(layer => page.addLayer(layer));
 console.log(page.toJSON());
 ```
 
-# DOM tree to a Sketch page
+# Convert DOM tree to a Sketch page
 
 Traversing the DOM yourself and calling `nodeToSketchLayers` on each node is possible bot not recommended (there are multiple ways you can do it wrong). You should use `nodeTreeToSketchPage` (and `nodeTreeToSketchGroup`) to do the traversing for you (you'll get nice Sketch groups for free).
 
@@ -43,7 +49,7 @@ page.setName('DOM tree to a Sketch page');
 console.log(page.toJSON());
 ```
 
-# DOM Node to a Sketch symbol
+# Convert DOM Node to a Sketch symbol
 
 If you are not familiar with Sketch symbols you can read about them [here](https://sketchapp.com/docs/symbols/).
 
@@ -74,7 +80,7 @@ page.addLayer(symbol);
 console.log(page.toJSON());
 ```
 
-# Creating Sketch text styles and document colors
+# Create Sketch text styles and document colors
 
 You can read about text styles [here](https://www.sketchapp.com/docs/text/text-styles/) and about document colors [here](https://www.sketchapp.com/docs/styling/color/).
 
