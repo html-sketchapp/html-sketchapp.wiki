@@ -31,6 +31,8 @@ layers.forEach(layer => page.addLayer(layer));
 console.log(page.toJSON());
 ```
 
+🎮Play with this code on [CodePen](https://codepen.io/kdzwinel/project/editor/AwzQqy)🎮
+
 # Convert DOM tree to a Sketch page
 
 Traversing the DOM yourself and calling `nodeToSketchLayers` on each node is possible bot not recommended (there are multiple ways you can do it wrong). You should use `nodeTreeToSketchPage` (and `nodeTreeToSketchGroup`) to do the traversing for you (you'll get nice Sketch groups for free).
