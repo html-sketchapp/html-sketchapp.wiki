@@ -55,7 +55,7 @@ console.log(page.toJSON());
 If you are not familiar with Sketch symbols you can read about them [here](https://sketchapp.com/docs/symbols/).
 
 ```js
-import {Page, SymbolMaster, nodeToSketchLayers} from '@brainly/html-sketchapp';
+import {Page, SymbolMaster, nodeTreeToSketchGroup} from '@brainly/html-sketchapp';
 
 // node that we want to extract
 const node = document.querySelector('.button');
@@ -64,10 +64,8 @@ const node = document.querySelector('.button');
 const symbol = new SymbolMaster({x: 0, y: 0});
 symbol.setName('Primary Button');
 
-// each node may be exported as multiple Sketch layers
-const layers = nodeToSketchLayers(node);
-
-layers.forEach(layer => symbol.addLayer(layer));
+// convert button from html to sketch and add it to a symbol ✨
+symbol.addLayer(nodeTreeToSketchGroup(node));
 
 // Sketch page where our Sketch symbol will live
 const page = new Page({width: 100, height: 100});
@@ -147,4 +145,7 @@ const iconInstance = iconSymbols.get('hamburger-menu').getSymbolInstance({x: 10,
 
 // we add icon instance to page (you can add it to a master symbol, or a grup, in the same way)
 page.addLayer(iconInstance);
+
+// our page.asketch.json file that can be imported via Sketch plugin
+console.log(page.toJSON());
 ```
