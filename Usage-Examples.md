@@ -116,6 +116,11 @@ Once you have symbols you can start using them to create instances.
 🔥By putting instances into other master symbols you get [overrides](https://sketchapp.com/docs/symbols/nested-symbols#nested-overrides).
 
 ```js
+import {Page, SymbolMaster, nodeTreeToSketchGroup} from '@brainly/html-sketchapp';
+
+// Sketch page where our Sketch layers will live
+const page = new Page({width: 100, height: 100});
+
 // we will keep references to icon master symbols here
 const iconSymbols = new Map();
 
@@ -126,6 +131,9 @@ document.querySelectorAll('.icon').forEach(iconDiv => {
     // we put symbols one over another because we don't care here, you may want to do something smarter here
     const masterSymbol = new SymbolMaster({x: 0, y: 0});
     masterSymbol.setName(name);
+
+    // convert icon div from html to sketch ✨
+    masterSymbol.addLayer(nodeTreeToSketchGroup(iconDiv));
 
     // master symbol has to live somewhere in the Sketch document if we want to reference it
     page.addLayer(masterSymbol);
