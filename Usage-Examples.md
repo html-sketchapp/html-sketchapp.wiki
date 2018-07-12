@@ -31,7 +31,7 @@ layers.forEach(layer => page.addLayer(layer));
 console.log(page.toJSON());
 ```
 
-🎮Play with this code on [CodePen](https://codepen.io/kdzwinel/project/editor/AwzQqy)🎮
+🎮 Play with this code on [CodePen](https://codepen.io/kdzwinel/project/editor/AwzQqy). 🎮
 
 # Convert DOM tree to a Sketch page
 
