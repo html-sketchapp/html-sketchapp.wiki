@@ -3,6 +3,7 @@ Here you can learn how to:
 - [Convert DOM tree to a Sketch page](#convert-dom-tree-to-a-sketch-page)
 - [Convert DOM Node to a Sketch symbol](#convert-dom-node-to-a-sketch-symbol)
 - [Create Sketch text styles and document colors](#create-sketch-text-styles-and-document-colors)
+- [Create and use instance of a symbol](#create-and-use-instance-of-a-symbol)
 
 # Convert single DOM Node to Sketch layers
 
@@ -106,4 +107,36 @@ doc.addTextStyle(textLayer);
 
 // our document.asketch.json file that can be imported via Sketch plugin
 console.log(doc.toJSON());
+```
+
+# Create and use instance of a symbol
+
+Once you have symbols you can start using them to create instances.
+
+🔥By putting instances into other master symbols you get [overrides](https://sketchapp.com/docs/symbols/nested-symbols#nested-overrides).
+
+```js
+// we will keep references to icon master symbols here
+const iconSymbols = new Map();
+
+document.querySelectorAll('.icon').forEach(iconDiv => {
+    // lets say we have this structure: <div data-name="hamburger-menu"><svg>…</svg></div>
+    const name = iconDiv.dataset.name;
+
+    // we put symbols one over another because we don't care here, you may want to do something smarter here
+    const masterSymbol = new SymbolMaster({x: 0, y: 0});
+    masterSymbol.setName(name);
+
+    // master symbol has to live somewhere in the Sketch document if we want to reference it
+    page.addLayer(masterSymbol);
+
+    // we collect master symbol references for later
+    iconSymbols.set(name, masterSymbol);
+});
+
+// we grab a master symbol, create an instance of given size in given position
+const iconInstance = iconSymbols.get('hamburger-menu').getSymbolInstance({x: 10, y: 10, width: 24, height: 24});
+
+// we add icon instance to page (you can add it to a master symbol, or a grup, in the same way)
+page.addLayer(iconInstance);
 ```
