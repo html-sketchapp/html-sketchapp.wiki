@@ -8,7 +8,7 @@ Checklist for project owners releasing new version of html-sketchapp:
     - [hot tip!] We follow [SemVer](https://semver.org/). If your release breaks public API in any way (e.g. removed method, renamed class, different default parameters for method, new required parameters) be sure to bump first number. If your release only extends public API and improves support then bump second number. Finally, if your release only fixes a bug w/o any API changes or introducing new features bump the last number.
 1. Run html-sketchapp tests (`npm test`) and make sure they pass
 1. Update Sketch to latest version
-1. Build the plugin (`npm build`) install it in Sketch
+1. Build the plugin (`npm run build`) install it in Sketch
     - make sure it shows correct version (<img src='https://i.imgur.com/kUm6V5H.png' width="250"/>)!
 1. Test everything. Some ideas:
     - try importing old `.asketch.json` files and see if they work
