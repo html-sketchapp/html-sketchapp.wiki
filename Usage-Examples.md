@@ -35,7 +35,7 @@ console.log(page.toJSON());
 
 # Convert DOM tree to a Sketch page
 
-Traversing the DOM yourself and calling `nodeToSketchLayers` on each node is possible bot not recommended (there are multiple ways you can do it wrong). You should use `nodeTreeToSketchPage` (and `nodeTreeToSketchGroup`) to do the traversing for you (you'll get nice Sketch groups for free).
+Traversing the DOM yourself and calling `nodeToSketchLayers` on each node is possible but not recommended (there are multiple ways you can do it wrong). You should use `nodeTreeToSketchPage` (and `nodeTreeToSketchGroup`) to do the traversing for you (you'll get nice Sketch groups for free).
 
 ```js
 import {nodeTreeToSketchPage} from '@brainly/html-sketchapp';
