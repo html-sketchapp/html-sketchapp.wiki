@@ -28,7 +28,7 @@ Checklist for project owners releasing new version of html-sketchapp:
    1. Compress latest version of the plugin using ZIP and name the file "asketch2sketch-X-X-X.sketchplugin.zip" (replace X's with major, minor and patch version number of new release)
    1. Attach zipped plugin file to the release (<img src='https://imgur.com/03LEKNH.png' width='200' />)
    1. Publish the release (don't worry it's editable)
-1. Publish release to NPM - `npm publish` in the main folder.
+1. Publish release to NPM - `npm publish` from the newest master.
     - If you are doing it for the first time, you may need to ask someone to add you to the `@brainly` organization on npm.
 1. Tweet about it!
     - remember to mention all contributors using their twitter handles
