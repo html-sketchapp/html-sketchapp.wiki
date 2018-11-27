@@ -1,5 +1,5 @@
 - [x] element sizes and positions
-  - [ ] pseudoelements (before, after, input placeholder, list decoration) - see #20
+  - [ ] pseudoelements (before, after, input placeholder, list decoration) - see https://github.com/brainly/html-sketchapp/issues/20
   - [ ] `<iframe>`
   - [ ] `<video>`
   - [ ] `<picture>`
