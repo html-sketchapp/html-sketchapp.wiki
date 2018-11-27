@@ -1,5 +1,5 @@
 - [x] element sizes and positions
-  - [ ] pseudoelements (before, after, input placeholder, list decoration)
+  - [ ] pseudoelements (before, after, input placeholder, list decoration) - see #20
   - [ ] `<iframe>`
   - [ ] `<video>`
   - [ ] `<picture>`
