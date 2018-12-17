@@ -8,5 +8,10 @@ Here you can learn:
 
 ----
 
+Advanced topics:
+- Overrides
+
+----
+
 For project owners:
 - [new release checklist](https://github.com/brainly/html-sketchapp/wiki/Release-checklist)
