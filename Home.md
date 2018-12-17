@@ -6,10 +6,10 @@ Here you can learn:
 - what [HTML/CSS stuff is supported](https://github.com/brainly/html-sketchapp/wiki/What's-supported%3F),
 - and [usage examples](https://github.com/brainly/html-sketchapp/wiki/Usage-Examples).
 
-## Advanced topics:
+## Advanced topics
 
 - [Middlewares](https://github.com/brainly/html-sketchapp/wiki/Middlewares) can help you hook into some html-sketchapp internals
 
-## For project owners:
+## For project owners
 
 - [new release checklist](https://github.com/brainly/html-sketchapp/wiki/Release-checklist)
