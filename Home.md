@@ -9,7 +9,7 @@ Here you can learn:
 ----
 
 Advanced topics:
-- [Overrides](https://github.com/brainly/html-sketchapp/wiki/Overrides)
+- [Middlewares](https://github.com/brainly/html-sketchapp/wiki/Middlewares) can help you hook into some html-sketchapp internals
 
 ----
 
