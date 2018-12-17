@@ -9,7 +9,7 @@ Here you can learn:
 ----
 
 Advanced topics:
-- Overrides
+- [Overrides](https://github.com/brainly/html-sketchapp/wiki/Overrides)
 
 ----
 
