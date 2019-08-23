@@ -2,7 +2,7 @@ Here you can learn how to:
 - [Convert single DOM Node to Sketch layers](#convert-single-dom-node-to-sketch-layers)
 - [Convert DOM tree to a Sketch page](#convert-dom-tree-to-a-sketch-page)
 - [Convert DOM Node to a Sketch symbol](#convert-dom-node-to-a-sketch-symbol)
-- [Create Sketch text styles and document colors](#create-sketch-text-styles-and-document-colors)
+- [Create text styles, layer styles and document colors](#create-sketch-text-styles-layer-styles-and-document-colors)
 - [Create and use instance of a symbol](#create-and-use-instance-of-a-symbol)
 
 # Convert single DOM Node to Sketch layers
@@ -81,9 +81,9 @@ page.addLayer(symbol);
 console.log(page.toJSON());
 ```
 
-# Create Sketch text styles and document colors
+# Create Sketch text styles, layer styles and document colors
 
-You can read about text styles [here](https://www.sketchapp.com/docs/text/text-styles/) and about document colors [here](https://www.sketchapp.com/docs/styling/color/).
+You can read about text styles [here](https://www.sketchapp.com/docs/text/text-styles/), layer styles [here](https://www.sketch.com/docs/styling/shared-styles/) and about document colors [here](https://www.sketchapp.com/docs/styling/color/).
 
 ```js
 import {Document, Text, nodeToSketchLayers} from '@brainly/html-sketchapp';
