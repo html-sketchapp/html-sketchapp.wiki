@@ -105,6 +105,15 @@ const textLayer = nodeToSketchLayers(textNode).filter(layer => layer instanceof 
 textLayer.setName('Heading');
 doc.addTextStyle(textLayer);
 
+// grab a node from which we want to extract layer style
+const boxNode = document.querySelector('box');
+
+// nodeToSketchLayers may produce multiple layers, but we are only interested in the first one (describing background, border and shadow in this case)
+const boxLayer = nodeToSketchLayers(boxNode)[0];
+boxLayer.setName('Box');
+
+doc.addLayerStyle(boxLayer);
+
 // our document.asketch.json file that can be imported via Sketch plugin
 console.log(doc.toJSON());
 ```
