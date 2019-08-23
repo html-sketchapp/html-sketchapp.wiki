@@ -5,7 +5,7 @@
   - [ ] `<picture>`
 - [x] shadow DOM
 - [ ] the way elements should behave when resized (responsivity)
-- [ ] native unstyled elements (e.g checkbox, input, select) see [#145] 
+- [ ] native unstyled elements (e.g checkbox, input, select) see [#145](https://github.com/html-sketchapp/html-sketchapp/issues/145)
 
 Images:
 
