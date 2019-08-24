@@ -4,7 +4,7 @@
   - [ ] `<video>`
   - [ ] `<picture>`
 - [x] shadow DOM (only by `nodeTreeToSketchPage` and only open shadow nodes)
-- [ ] the way elements should behave when resized (responsivity) see [#135] (https://github.com/html-sketchapp/html-sketchapp/issues/135)
+- [ ] the way elements should behave when resized (responsivity) see [#135](https://github.com/html-sketchapp/html-sketchapp/issues/135)
 - [ ] native unstyled elements (e.g checkbox, input, select) see [#145](https://github.com/html-sketchapp/html-sketchapp/issues/145), [#23](https://github.com/html-sketchapp/html-sketchapp/issues/23), [#38](https://github.com/html-sketchapp/html-sketchapp/issues/38)
 
 Images:
